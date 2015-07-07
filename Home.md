@@ -15,7 +15,9 @@ Et parce que LuaLaTeX est [l'avenir de LaTeX](http://www.cuk.ch/articles/5663). 
 ## Aperçu de CmathLuaTeX ##
 
 L'objectif de Cmath (qui existe déjà sous Word et OpenOffice/LibreOffice) est de taper ses formules aussi simplement que sur une calculatrice. La version pour LuaLaTeX est dans le même esprit. Ainsi, en tapant :
-```$\Cmath{x_1=(1-√5)/2}$```
+```
+$\Cmath{x_1=(1-√5)/2}$
+```
 on obtiendra après compilation :
 
 ![http://drive.google.com/uc?export=view&id=0B6jPgqbuNpgRR25kZndIbnd0Zmc&a=b.jpeg](http://drive.google.com/uc?export=view&id=0B6jPgqbuNpgRR25kZndIbnd0Zmc&a=b.jpeg)
