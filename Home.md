@@ -1,4 +1,4 @@
-C'est :
+Cmath pour LuaLaTeX c'est :
   * La syntaxe [Cmath](http://cdeval.free.fr/spip.php?article83) pour LaTeX,
   * Code source plus lisible que le code LaTeX,
   * Fonctionne avec n'importe quel éditeur LaTeX ; utilisation optimisée avec [TeXworks](https://www.tug.org/texworks/),
