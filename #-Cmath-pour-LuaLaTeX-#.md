@@ -1,5 +1,3 @@
-# Cmath pour LuaLaTeX #
-
 C'est :
   * La syntaxe [Cmath](http://cdeval.free.fr/spip.php?article83) pour LaTeX,
   * Code source plus lisible que le code LaTeX,
