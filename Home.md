@@ -6,7 +6,7 @@ Cmath pour LuaLaTeX c'est :
   * Tableaux de valeurs, de signes et de variations automatiques grâce à [Giac](http://www-fourier.ujf-grenoble.fr/~parisse/giac_fr.html),
   * Installation facile : deux lignes de code suffisent (ou une seule avec le package),
   * Fonctionne sous Linux, Window$ et probablement MacO$ (appel aux contributeurs !),
-  * Libre et gratuit, sous licence GNU GPL v3. Le code source est accessible [ici](https://code.google.com/p/cmathluatex/source/browse/trunk/CmathLuaTeX.lua). L'onglet [Issues](https://code.google.com/p/cmathluatex/issues/list) de cette page permet de remonter des bogues, de proposer des améliorations, etc...
+  * Libre et gratuit, sous licence GNU GPL v3. Le code source est accessible [ici](https://github.com/cdevalland/cmathluatex/blob/master/CmathLuaTeX.lua). L'onglet [Issues](https://github.com/cdevalland/cmathluatex/issues) de cette page permet de remonter des bogues, de proposer des améliorations, etc...
 
 ## Pourquoi LuaLaTeX ? ##
 Parce que LuaLaTeX allie la qualité de LaTeX à la puissance d'un langage de programmation.
