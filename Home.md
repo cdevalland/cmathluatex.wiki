@@ -403,7 +403,7 @@ La touche `F9` provoque une interprétation complète de l'expression par CmathL
 
 La combinaison `Ctrl+F9` appelle exactement la même fonction que LuaLaTeX et renvoie le code LaTeX correspondant. Le code produit est donc indépendant de CmathLuaTeX. C'est utile aussi lors des appels à des calculs formels ou des tableaux de signes ou de variations. Cela évite de lancer des appels à XCAS à chaque compilation puisque c'est texworks qui fait cet appel une fois pour toute ; le code renvoyé est du pur LaTeX.
 
-Pour voir en détail comment installer et configurer TeXworks, consulter cette [page](ConfigTeXworks.md).
+Pour voir en détail comment installer et configurer TeXworks, consulter cette [page](Configuration-TeXworks).
 
 ### Quid de la portabilité ? ###
 Comme je l'ai expliqué, il est nécessaire de compiler le code source avec LuaLaTeX. Pourtant, il est possible de convertir toutes les commandes `\Cmath` d'un document en code LaTeX pour obtenir un code source standard et portable. Cela permet, par exemple, de le compiler avec pdfLaTeX, de le publier dans un wiki, un forum, etc...
@@ -429,7 +429,7 @@ On a : \[f \left( \frac{\pi }{3}\right)  = \frac{\sqrt{3}}{2}\]
 ```
 
 ## CmathLuaTeX portable pour windows ##
-Dans nos collèges et lycées, les ordinateurs sont pour une majorité sous windows. Voici une méthode qui permet de créer une clé USB prête à l'emploi pour compiler ses textes avec CmathLuaTeX. Aucun droit d'administration ne sont nécessaires. Il suffit d'insérer la clé pour pouvoir commencer à rédiger. Suivez ce lien pour [créer sa clé USB](CmathluatexPortable).
+Dans nos collèges et lycées, les ordinateurs sont pour une majorité sous windows. Voici une méthode qui permet de créer une clé USB prête à l'emploi pour compiler ses textes avec CmathLuaTeX. Aucun droit d'administration ne sont nécessaires. Il suffit d'insérer la clé pour pouvoir commencer à rédiger. Suivez ce lien pour [créer sa clé USB](Cmathluatex-Portable).
 
 ## Liste de diffusion ##
 Pour rester informé des nouveautés et des mises à jour, inscrivez-vous à cette liste :
