@@ -429,7 +429,7 @@ On a : \[f \left( \frac{\pi }{3}\right)  = \frac{\sqrt{3}}{2}\]
 ```
 
 ## CmathLuaTeX portable pour windows ##
-Dans nos collèges et lycées, les ordinateurs sont pour une majorité sous windows. Voici une méthode qui permet de créer une clé USB prête à l'emploi pour compiler ses textes avec CmathLuaTeX. Aucun droit d'administration ne sont nécessaires. Il suffit d'insérer la clé pour pouvoir commencer à rédiger. Suivez ce lien pour [créer sa clé USB](CmathluatexPortable.md).
+Dans nos collèges et lycées, les ordinateurs sont pour une majorité sous windows. Voici une méthode qui permet de créer une clé USB prête à l'emploi pour compiler ses textes avec CmathLuaTeX. Aucun droit d'administration ne sont nécessaires. Il suffit d'insérer la clé pour pouvoir commencer à rédiger. Suivez ce lien pour [créer sa clé USB](CmathluatexPortable).
 
 ## Liste de diffusion ##
 Pour rester informé des nouveautés et des mises à jour, inscrivez-vous à cette liste :
