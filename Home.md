@@ -361,7 +361,7 @@ Il suffit pour cela de mettre dans un répertoire visible par la distribution La
 Ceci fait, essayez de compiler le petit document ci-dessus.
 
 ### Pour utiliser Xcas ###
-Xcas doit être installé sur votre ordinateur et il faut configurer votre éditeur pour compiler en LuaLaTeX avec l'option `-shell-escape` pour les appels à Xcas. De plus, l'auteur Bernard Parisse, suite à nos échanges, a fait quelques corrections nécessaires au fonctionnement de `CmathLuaTeX`. Il faut donc impérativement télécharger Xcas en version supérieure ou égale à 1.1.1. La dernière version stable datée de juin 2014 convient très bien : http://www-fourier.ujf-grenoble.fr/~parisse/install_fr. J'en profite pour remercier ici Bernard pour sa grande disponibilité et sa rapidité à résoudre les problèmes.
+Xcas doit être installé sur votre ordinateur et il faut configurer votre éditeur pour compiler en LuaLaTeX avec l'option `-shell-escape` pour les appels à Xcas. De plus, l'auteur Bernard Parisse, suite à nos échanges, a fait quelques corrections nécessaires au fonctionnement de `CmathLuaTeX`. Il faut donc impérativement télécharger Xcas en version supérieure ou égale à 1.1.1 (datée de juin 2014) : http://www-fourier.ujf-grenoble.fr/~parisse/install_fr. J'en profite pour remercier ici Bernard pour sa grande disponibilité et sa rapidité à résoudre les problèmes.
 
 Les utilisateurs de windows qui n'auraient pas choisi d'installer Xcas dans le répertoire par défaut devront modifier cette ligne du fichier `CmathLuaTeX.lua` pour prendre en compte votre répertoire d'installation (faites une recherche sur "bash") :
 ```
