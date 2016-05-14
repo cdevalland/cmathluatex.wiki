@@ -27,7 +27,7 @@ Ce sont les mêmes fonctions qui sont appelées par `LuaLaTeX` que celles appel�
 
 ### Configurer la compilation ###
 
-Il faut configurer TeXworks pour compiler en LuaLaTeX avec l'option `-shell-escape` pour les appels à Xcas. Ajouter cet argument à l'outil de traitement LuaLaTeX comme ceci :
+Il faut configurer TeXworks pour compiler en LuaLaTeX avec l'option `-shell-escape` pour les appels à Xcas. Ajouter cet argument à l'outil de traitement LuaLaTeX comme ceci (il doit être en première position) :
 
 ![http://drive.google.com/uc?export=view&id=0B6jPgqbuNpgROEJleVhiQVdPN1E&a=b.jpeg](http://drive.google.com/uc?export=view&id=0B6jPgqbuNpgROEJleVhiQVdPN1E&a=b.jpeg)
 
@@ -48,5 +48,6 @@ Tapez `xcas(1+2)` suivi de `Ctrl+F9` :
 ```
 $3$ % Traduction CmathLuaTeX de : xcas(1+2)
 ```
+Si certains raccourcis ne fonctionnent pas, il se peut que leur séquence de touche soient interceptée par le système d'exploitation. Le cas s'est présenté sur un Linux Mint. Dans ce cas, désactivez le raccourci concerné dans dans le système.
 
-C'est prêt.
+Enjoy !
