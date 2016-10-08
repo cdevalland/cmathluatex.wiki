@@ -20,7 +20,8 @@ Dans le menu `"Fichier"`, choisir `"nouveau à partir d'un modèle"` puis dans `
 
 **Configuration de TeXworks**
 
-La version installée par texlive est la version stable de texworks. Elle ne convient pas pour utiliser cmathluatex car elle ne sait pas utiliser la librairie lpeg. Nous allons la remplacer par la dernière version de texworks. Pour cela, téléchargez le fichier TeXworks zippé à partir de ce [lien](https://drive.google.com/folderview?id=0B5iVT8Q7W44pNDlQVm9uRGpEWHc&tid=0B5iVT8Q7W44pMkNLblFjUzdQUVE#list). Ouvrez le répertoire `texlive\tlpkg\texworks` sur la clé. Remplacez le fichier `texworks.exe` de ce répertoire par celui contenu dans le fichier zip. Faîtes de même avec le répertoire `share`. Placez également dans ce répertoire le fichier `lpeg.dll` que je fournis dans mon archive `cmathluatex.zip` ou celui fourni par les développeurs de texworks (au même lien que précédemment, dans le sous répertoire `Lua 5.2 Modules`). Le fichier `lua52.dll` n'est pas nécessaire car il est déjà inclus dans texlive.
+La version installée par texlive est la version stable de texworks. Elle ne convient pas pour utiliser cmathluatex car elle ne sait pas utiliser la librairie lpeg. 
+Il va falloir la remplacer par une version de texworks capable d'utiliser lpeg pour analyser les instructions CmathLuaTeX. Le répertoire `TeXworks 0.5-20160206 Windows` que je fournis contient les fichiers qu'il faut mettre dans le répertoire `texlive\tlpkg\texworks` sur la clé. Commencer par renommer `texlive\tlpkg\texworks` en `texlive\tlpkg\texworks.old` puis créer un nouveau répertoire `texlive\tlpkg\texworks` et y déverser le contenu de `TeXworks 0.5-20160206 Windows`.
 
 Se placer ensuite sur `texlive\texmf-config\texworks` et y mettre mes répertoires `scripts` et `configuration`.
 
