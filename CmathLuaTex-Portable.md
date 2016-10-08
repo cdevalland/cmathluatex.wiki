@@ -25,7 +25,7 @@ Il va falloir la remplacer par une version de texworks capable d'utiliser lpeg p
 
 Se placer ensuite sur `texlive\texmf-config\texworks` et y mettre mes répertoires `scripts` et `configuration`.
 
-Test de la configuration : appelez texworks avec le menu `Editor` de `tl-tray-menu.exe`. Vérifiez avec le menu `Aide` qu'il s'agit bien d'une version supérieure à la `1280`. Dans texworks, tapez un `a` suivi de F9. Vous obtenez `$\Cmath{a}$`.
+Test de la configuration : appelez texworks avec le menu `Editor` de `tl-tray-menu.exe`. Dans texworks, tapez un `a` suivi de F9. Vous obtenez `$\Cmath{a}$`.
 
 Se placer maintenant dans `"Mes documents"` sur la clé. Y copier le `Document test pour CmathLuaTeX.tex` ainsi que `CmathLuaTeX.lua`. Ouvrir le document test avec texworks et le compiler. Le PDF devrait apparaître.
 
